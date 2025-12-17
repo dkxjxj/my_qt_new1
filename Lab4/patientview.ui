@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PatientView</class>
+ <widget class="QWidget" name="PatientView">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>674</width>
+    <height>467</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>患者管理</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QLineEdit" name="textSearch">
+       <property name="placeholderText">
+        <string>请输入姓名进行查找</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btSearch">
+       <property name="text">
+        <string>查找</string>
+       </property>
+       <property name="icon">
+        <iconset resource="res.qrc">
+         <normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/find.png</normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/find.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btAdd">
+       <property name="text">
+        <string>添加</string>
+       </property>
+       <property name="icon">
+        <iconset resource="res.qrc">
+         <normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/add.png</normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/add.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btDelete">
+       <property name="text">
+        <string>删除</string>
+       </property>
+       <property name="icon">
+        <iconset resource="res.qrc">
+         <normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/delect.png</normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/delect.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btEdit">
+       <property name="text">
+        <string>修改</string>
+       </property>
+       <property name="icon">
+        <iconset resource="res.qrc">
+         <normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/edit.png</normaloff>:/wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/edit.png</iconset>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableView" name="tableView"/>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>

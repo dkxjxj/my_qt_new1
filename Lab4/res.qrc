@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/add.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/backward.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/delect.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/edit.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/find.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/Login.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/logout.png</file>
+        <file>../../../../wxfiles/xwechat_files/wxid_azlozhnm4oyn22_1654/msg/file/2025-12/qt_picture/qt_y/return.png</file>
+    </qresource>
+</RCC>
